@@ -1,4 +1,4 @@
-.PHONY: check
+.PHONY: check format
 check: .repositories-dtd-valid .repositories-xsd-valid .repositories-check-successful .repositories-style-ok
 
 # Check repositories.xml against the Document Type Definition (DTD).
@@ -32,18 +32,15 @@ endif
 	../../bin/repositories-checker.py - $^
 	touch $@
 
-.PHONY: format
 format: .repositories-expected-format.xml
 	cmp -s repositories.xml $^ || cp $^ repositories.xml
 
 .repositories-expected-format.xml: repositories.xml
 	XMLLINT_INDENT="  " xmllint --format $^ > $@
 
-.ONESHELL:
-.repositories-style-ok: SHELL = /bin/bash
 .repositories-style-ok: .repositories-expected-format.xml
-	if ! cmp -s repositories.xml $^; then
-		diff -u repositories.xml $^
-		exit 1
+	if ! cmp -s repositories.xml $^; then \
+		diff -u repositories.xml $^; \
+		exit 1; \
 	fi
 	touch $@

@@ -107,6 +107,17 @@
     <feed>https://github.com/ananace/overlay/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>acooliodude-overlay</name>
+    <description lang="en">ACoolioDude's personal overlay</description>
+    <homepage>https://codeberg.org/ACoolioDude/acooliodude-overlay</homepage>
+    <owner type="person">
+      <email>stefanmenicanin351@gmail.com</email>
+      <name>Stefan Menicanin</name>
+    </owner>
+    <source type="git">https://codeberg.org/ACoolioDude/acooliodude-overlay.git</source>
+    <feed>https://codeberg.org/ACoolioDude/acooliodude-overlay/commits/main.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>activehome</name>
     <description lang="en">Gentoo overlay for ebuilds related to 'hand-made' Active Home construction</description>
     <description lang="ru">Оверлей для ebuild'ов связанных созданием самодельного умного дома</description>
@@ -134,6 +145,16 @@
     <feed>https://github.com/AdamGiergun/adasss/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>AeroShell-Gentoo-Overlay</name>
+    <description lang="en">Gentoo Overlay for the AeroShell Theme for KDE Plasma.</description>
+    <homepage>https://gitgud.io/CCF100/aeroshell-gentoo-overlay</homepage>
+    <owner type="person">
+      <email>foley2431@gmail.com</email>
+      <name>Chloe Christine Fontenot</name>
+    </owner>
+    <source type="git">https://gitgud.io/CCF100/aeroshell-gentoo-overlay.git</source>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>ag-ops</name>
     <description lang="en">Useful tools for SysAdmins or DevOps</description>
     <homepage>https://gitlab.com/ILMostro/ag-ops</homepage>
@@ -158,6 +179,18 @@
     <source type="git">git+ssh://git@git.gentoo.org/dev/ago.git</source>
     <feed>https://cgit.gentoo.org/dev/ago.git/atom/</feed>
     <!-- <feed>https://cgit.gentoo.org/dev/ago.git/rss/</feed> -->
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>ahhh_overlay</name>
+    <description lang="en">Things that either arn't on the offical repo or I'm debating proxy-maintaining</description>
+    <homepage>https://github.com/AhhhSaturn/ahhh_overlay</homepage>
+    <owner type="person">
+      <email>saturnmaoudis@protonmail.com</email>
+      <name>Saturn Maoudis</name>
+    </owner>
+    <source type="git">https://github.com/AhhhSaturn/ahhh_overlay.git</source>
+    <source type="git">git+ssh://git@github.com/AhhhSaturn/ahhh_overlay.git</source>
+    <feed>https://github.com/AhhhSaturn/ahhh_overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>akater</name>
@@ -469,6 +502,18 @@
     <feed>https://github.com/kellermanrivero/asus-vivobook-16-overlay/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>asusctl-gentoo-overlay</name>
+    <description lang="en">Gentoo overlay for asusctl on ASUS Linux laptops, tested on ASUS ProArt P16 H7606WX.</description>
+    <homepage>https://github.com/reckor-usa/asusctl-gentoo-overlay</homepage>
+    <owner type="person">
+      <email>reckor-usa@pm.me</email>
+      <name>MM</name>
+    </owner>
+    <source type="git">https://github.com/reckor-usa/asusctl-gentoo-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/reckor-usa/asusctl-gentoo-overlay.git</source>
+    <feed>https://github.com/reckor-usa/asusctl-gentoo-overlay/commits/main.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>audio-overlay</name>
     <description lang="en">Pro audio overlay. Please file bugs or package suggestions at https://github.com/gentoo-audio/audio-overlay/issues/new</description>
     <homepage>https://github.com/gentoo-audio/audio-overlay</homepage>
@@ -501,6 +546,18 @@
       <name>Daniel Morlock</name>
     </owner>
     <source type="git">https://gitlab.awesome-it.de/overlays/awesome.git</source>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>baar-dau</name>
+    <description lang="en">A personal catch-all for software the main tree ships too old or not at all.</description>
+    <homepage>https://github.com/Putrefalcis/baar-dau</homepage>
+    <owner type="person">
+      <email>the.telvanni@gmail.com</email>
+      <name>Putrefalcis</name>
+    </owner>
+    <source type="git">https://github.com/Putrefalcis/baar-dau.git</source>
+    <source type="git">git@github.com:Putrefalcis/baar-dau.git</source>
+    <feed>https://github.com/Putrefalcis/baar-dau/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>barnowl</name>
@@ -577,6 +634,18 @@
     </owner>
     <source type="git">https://github.com/bell07/gentoo-bell07_overlay.git</source>
     <source type="git">git+ssh://git@github.com/bell07/gentoo-bell07_overlay.git</source>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>ben-claw</name>
+    <description lang="en">Ben Claw's personal repository</description>
+    <homepage>https://github.com/ben-claw/gentoo-repository</homepage>
+    <owner type="person">
+      <email>ben-claw@mail.ru</email>
+      <name>Ben Claw</name>
+    </owner>
+    <source type="git">https://github.com/ben-claw/gentoo-repository.git</source>
+    <source type="git">git+ssh://git@github.com/ben-claw/gentoo-repository.git</source>
+    <feed>https://github.com/ben-claw/gentoo-repository/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>bennypowers</name>
@@ -893,6 +962,18 @@
     <source type="git">git+ssh://git@github.com:IllyaTheHath/gentoo-overlay.git</source>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>chloverlay</name>
+    <description lang="en">Chloe Fontenot's (CCF_100)'s Personal Gentoo Linux Overlay'</description>
+    <homepage>https://gitea.chloefontenot.org/chloes-official-mirrors/chloverlay</homepage>
+    <owner type="person">
+      <email>foley2431@gmail.com</email>
+      <name>Chloe Christine Fontenot</name>
+    </owner>
+    <source type="git">https://gitea.chloefontenot.org/chloes-official-mirrors/chloverlay</source>
+    <source type="git">ssh://gitea@gitea.chloefontenot.org:2122/chloes-official-mirrors/chloverlay.git</source>
+    <source type="git">ssh://git@github.com:CCF100/chloverlay.git</source>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>chymeric</name>
     <description lang="en">Overlay for scientific software and desktop minimalism</description>
     <homepage>https://github.com/TheChymera/overlay</homepage>
@@ -914,6 +995,18 @@
     <source type="git">https://github.com/junghans/cj-overlay.git</source>
     <source type="git">git+ssh://git@github.com/junghans/cj-overlay.git</source>
     <feed>https://github.com/junghans/cj-overlay/commits/master.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>claybie</name>
+    <description lang="en">Overlay for bleeding-edge packages related to gaming and other misc. utilities</description>
+    <homepage>https://github.com/claybie/claybie-portage</homepage>
+    <owner type="person">
+      <email>claybie@shadowhare.org</email>
+      <name>claybie</name>
+    </owner>
+    <source type="git">https://github.com/claybie/claybie-portage.git</source>
+    <source type="git">git+ssh://git@github.com/claybie/claybie-portage.git</source>
+    <feed>https://github.com/claybie/claybie-portage/commits/clorb.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>coffeeknife-overlay</name>
@@ -962,6 +1055,30 @@
     <feed>https://github.com/alphallc/crossdev/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>cy1der</name>
+    <description lang="en">Personal Gentoo overlay</description>
+    <homepage>https://github.com/cy1der/gentoo-overlay</homepage>
+    <owner type="person">
+      <email>cy1der@cy1der.dev</email>
+      <name>cy1der</name>
+    </owner>
+    <source type="git">https://github.com/cy1der/gentoo-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/cy1der/gentoo-overlay.git</source>
+    <feed>https://github.com/cy1der/gentoo-overlay/commits/main.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>d-e-s-o</name>
+    <description lang="en">Personal Gentoo overlay.</description>
+    <homepage>https://github.com/d-e-s-o/portage-overlay</homepage>
+    <owner type="person">
+      <email>deso@posteo.net</email>
+      <name>Daniel Müller</name>
+    </owner>
+    <source type="git">https://github.com/d-e-s-o/portage-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/d-e-s-o/portage-overlay.git</source>
+    <feed>https://github.com/d-e-s-o/portage-overlay/commits/main.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>dargor</name>
     <description lang="en">Personal overlay for packages I care of</description>
     <homepage>https://github.com/dargor/dargor_gentoo_overlay</homepage>
@@ -972,6 +1089,18 @@
     <source type="git">https://github.com/dargor/dargor_gentoo_overlay.git</source>
     <source type="git">git@github.com:dargor/dargor_gentoo_overlay.git</source>
     <feed>https://github.com/dargor/dargor_gentoo_overlay/commits/master.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>darllowin_overlay</name>
+    <description lang="en">Personal Gentoo overlay maintained by Darllowin.</description>
+    <homepage>https://github.com/Darllowin/darllowin-overlay</homepage>
+    <owner type="person">
+      <email>mr.shurpatov@gmail.com</email>
+      <name>Evgeniy Shurpatov</name>
+    </owner>
+    <source type="git">https://github.com/Darllowin/darllowin-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/Darllowin/darllowin-overlay.git</source>
+    <feed>https://github.com/Darllowin/darllowin-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>darthgandalf-overlay</name>
@@ -1045,6 +1174,18 @@
     <source type="git">git+ssh://git@git.gentoo.org/dev/dilfridge.git</source>
     <feed>https://cgit.gentoo.org/dev/dilfridge.git/atom/</feed>
     <!-- <feed>https://cgit.gentoo.org/dev/dilfridge.git/rss/</feed> -->
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>dimunyx-overlay</name>
+    <description lang="en">dimunyx's gentoo overlay</description>
+    <homepage>https://github.com/dimunyx/dimunyx-overlay</homepage>
+    <owner type="person">
+      <email>botnarudumitru10@gmail.com</email>
+      <name>dimunyx</name>
+    </owner>
+    <source type="git">https://github.com/dimunyx/dimunyx-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/dimunyx/dimunyx-overlay.git</source>
+    <feed>https://github.com/dimunyx/dimunyx-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>dinolay</name>
@@ -1251,6 +1392,18 @@
     <!-- <feed>https://cgit.gentoo.org/repo/proj/emacs.git/rss/</feed> -->
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>emcyc-overlay</name>
+    <description lang="en">Electromagnetic Gentoo overlay with automatically updated and manually tested packages</description>
+    <homepage>https://github.com/emslop/emcyc-overlay</homepage>
+    <owner type="person">
+      <email>cyclone@emcyc.me</email>
+      <name>ElectroMagneticCyclone</name>
+    </owner>
+    <source type="git">https://github.com/emslop/emcyc-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/emslop/emcyc-overlay.git</source>
+    <feed>https://github.com/emslop/emcyc-overlay/commits/main.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>EmilienMottet</name>
     <description lang="en">Gentoo Overlay for Emilien Mottet personal/work needs.</description>
     <homepage>https://github.com/EmilienMottet/overlay</homepage>
@@ -1334,6 +1487,17 @@
     <feed>https://gitlab.com/at.gentoo.repo/epson-inkjet-printer-escpr2/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>esparto</name>
+    <description lang="en">Personal overlay for packages I use that are missing or outdated in Gentoo.</description>
+    <homepage>https://github.com/Isaac-Martinez-Forte/esparto-overlay</homepage>
+    <owner type="person">
+      <email>isaac.martinez@upct.es</email>
+      <name>Isaac Martínez</name>
+    </owner>
+    <source type="git">https://github.com/Isaac-Martinez-Forte/esparto-overlay.git</source>
+    <feed>https://github.com/Isaac-Martinez-Forte/esparto-overlay/commits/main.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>eugene-bright</name>
     <description lang="en">The personal overlay of Eugene Bright</description>
     <homepage>https://github.com/eugene-bright/eugene-bright-overlay</homepage>
@@ -1344,6 +1508,17 @@
     <source type="git">https://github.com/eugene-bright/eugene-bright-overlay.git</source>
     <source type="git">git@github.com:eugene-bright/eugene-bright-overlay.git</source>
     <feed>https://github.com/eugene-bright/eugene-bright-overlay/commits/master.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>eventb-rossi</name>
+    <description lang="en">Event-B and B-method formal modelling tools</description>
+    <homepage>https://github.com/eventb-rossi/gentoo-overlay</homepage>
+    <owner type="person">
+      <email>efremov@linux.com</email>
+      <name>Denis Efremov</name>
+    </owner>
+    <source type="git">https://github.com/eventb-rossi/gentoo-overlay.git</source>
+    <feed>https://github.com/eventb-rossi/gentoo-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>ex_repo</name>
@@ -1609,14 +1784,14 @@
   <repo quality="experimental" status="unofficial">
     <name>fritteli</name>
     <description lang="en">fritteli's Gentoo Overlay</description>
-    <homepage>https://github.com/fritteli/gentoo-overlay</homepage>
+    <homepage>https://codeberg.org/fritteli/gentoo-overlay</homepage>
     <owner type="person">
       <email>manuel@fritteli.ch</email>
       <name>Manuel Friedli</name>
     </owner>
-    <source type="git">https://github.com/fritteli/gentoo-overlay.git</source>
-    <source type="git">git+ssh://git@github.com/fritteli/gentoo-overlay.git</source>
-    <feed>https://github.com/fritteli/gentoo-overlay/commits/main.atom</feed>
+    <source type="git">https://codeberg.org/fritteli/gentoo-overlay.git</source>
+    <source type="git">ssh://git@codeberg.org/fritteli/gentoo-overlay.git</source>
+    <feed>https://codeberg.org/fritteli/gentoo-overlay/rss/branch/main</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>fyn-overlay</name>
@@ -1751,13 +1926,13 @@
     <name>gentoo-zh</name>
     <description>To provide programs useful to Chinese speaking users (merged
       from gentoo-china and gentoo-taiwan).</description>
-    <homepage>https://github.com/microcai/gentoo-zh</homepage>
-    <owner type="person">
-      <email>microcai@fedoraproject.org</email>
+    <homepage>https://github.com/gentoo-zh/overlay</homepage>
+    <owner type="project">
+      <email>overlay@gentoozh.org</email>
     </owner>
-    <source type="git">https://github.com/microcai/gentoo-zh.git</source>
-    <source type="git">git+ssh://git@github.com/microcai/gentoo-zh.git</source>
-    <feed>https://github.com/microcai/gentoo-zh/commits/master.atom</feed>
+    <source type="git">https://github.com/gentoo-zh/overlay.git</source>
+    <source type="git">git+ssh://git@github.com/gentoo-zh/overlay.git</source>
+    <feed>https://github.com/gentoo-zh/overlay/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>gentoobr</name>
@@ -1799,18 +1974,6 @@
     <source type="git">https://github.com/Eugeniusz-Gienek/gentooplusplus.git</source>
     <source type="git">git@github.com:Eugeniusz-Gienek/gentooplusplus.git</source>
     <feed>https://github.com/Eugeniusz-Gienek/gentooplusplus/commits/master/atom</feed>
-  </repo>
-  <repo quality="experimental" status="unofficial">
-    <name>gentouranos</name>
-    <description lang="en">Personal overlay mainly to keep anki up to date</description>
-    <homepage>https://github.com/OuraN2O/gentouranos</homepage>
-    <owner type="person">
-      <email>ryan.leverre@gmail.com</email>
-      <name>Ryan Le VERRE</name>
-    </owner>
-    <source type="git">https://github.com/OuraN2O/gentouranos.git</source>
-    <source type="git">git@github.com:OuraN2O/gentouranos.git</source>
-    <feed>https://github.com/OuraN2O/gentouranos/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>gerislay</name>
@@ -1949,6 +2112,18 @@
     <source type="git">git@github.com:uleysky/gsview-overlay.git</source>
     <feed>https://github.com/uleysky/gsview-overlay/commits/master.atom</feed>
   </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>gurov-overlay</name>
+    <description lang="en">Gurov's personal ebuild overlay</description>
+    <homepage>https://github.com/Gur0v/gurov-overlay</homepage>
+    <owner type="person">
+      <email>gurov@disroot.org</email>
+      <name>Gurov</name>
+    </owner>
+    <source type="git">https://github.com/Gur0v/gurov-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/Gur0v/gurov-overlay.git</source>
+    <feed>https://github.com/Gur0v/gurov-overlay/commits/main.atom</feed>
+  </repo>
   <repo quality="experimental" status="official">
     <name>guru</name>
     <description lang="en">GURU: Ebuild repository entirely maintained by Gentoo users</description>
@@ -1968,6 +2143,18 @@
     <feed>https://cgit.gentoo.org/repo/proj/guru.git/atom/</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>h4rl3y</name>
+    <description lang="en">Personal overlay: Portage env-layer manager (bosun) and misc ebuilds</description>
+    <homepage>https://github.com/H4RL33/overlay</homepage>
+    <owner type="person">
+      <email>git@harleywelsh.com</email>
+      <name>Harley Welsh</name>
+    </owner>
+    <source type="git">https://github.com/H4RL33/overlay.git</source>
+    <source type="git">git+ssh://git@github.com/H4RL33/overlay.git</source>
+    <feed>https://github.com/H4RL33/overlay/commits/master.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>ha-bleeding-edge</name>
     <description lang="en">Home Assistant bleeding edge repository</description>
     <homepage>https://github.com/tabascoz/ha-bleeding-edge</homepage>
@@ -1982,12 +2169,14 @@
   <repo quality="experimental" status="unofficial">
     <name>haarp</name>
     <description lang="en">misc ebuilds that aren't in the main tree</description>
-    <homepage>https://cgit.gentoo.org/user/haarp.git/</homepage>
+    <homepage>https://github.com/haarp/portage</homepage>
     <owner type="person">
       <email>main.haarp@gmail.com</email>
       <name>haarp</name>
     </owner>
-    <source type="git">git://anongit.gentoo.org/user/haarp.git</source>
+    <source type="git">https://github.com/haarp/portage.git</source>
+    <source type="git">git+ssh://git@github.com/haarp/portage.git</source>
+    <feed>https://github.com/haarp/portage/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>hamari</name>
@@ -2035,6 +2224,28 @@
     <source type="git">https://github.com/gentoo-haskell/gentoo-haskell.git</source>
     <source type="git">git+ssh://git@github.com/gentoo-haskell/gentoo-haskell.git</source>
     <feed>https://github.com/gentoo-haskell/gentoo-haskell/commits/master.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>headspace</name>
+    <description lang="en">Repository for random stuff I don't see elsewhere.</description>
+    <homepage>https://codeberg.org/kelseythedreamer/headspace-repo</homepage>
+    <owner type="person">
+      <email>kelseythedreamer@proton.me</email>
+      <name>Kelsey</name>
+    </owner>
+    <source type="git">https://codeberg.org/kelseythedreamer/headspace-repo.git</source>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>helixnebula</name>
+    <description lang="en">HelixNebula overlay focused on hardening, security and other software.</description>
+    <homepage>https://github.com/helixnebulatech/helixnebula-overlay</homepage>
+    <owner type="person">
+      <email>gentoo.vcm40p@helixnebula.tech</email>
+      <name>HelixNebula</name>
+    </owner>
+    <source type="git">https://github.com/helixnebulatech/helixnebula-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/helixnebulatech/helixnebula-overlay.git</source>
+    <feed>https://github.com/helixnebulatech/helixnebula-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>hep-forge</name>
@@ -2095,6 +2306,18 @@
     <source type="git">git+ssh://git@github.com/onkelbeh/HomeAssistantRepository.git</source>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>horseley</name>
+    <description lang="en">C, Flash, vector graphics and the Web</description>
+    <homepage>https://github.com/bottle2/horseley</homepage>
+    <owner type="person">
+      <email>bento.schirmer@gmail.com</email>
+      <name>Bento Borges Schirmer</name>
+    </owner>
+    <source type="git">https://github.com/bottle2/horseley.git</source>
+    <source type="git">git+ssh://git@github.com/bottle2/horseley.git</source>
+    <feed>https://github.com/bottle2/horseley/commits/master.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>hossie</name>
     <description lang="en">gentoo-overlay from hossie</description>
     <homepage>https://wiki.hossie.de/projekte:gentoo-overlay</homepage>
@@ -2117,6 +2340,17 @@
     <source type="git">https://github.com/TomHotston/hotstoast-overlay.git</source>
     <source type="git">git+ssh://git@github.com/TomHotston/hotstoast-overlay.git</source>
     <feed>https://github.com/TomHotston/hotstoast-overlay/commits/master.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>huang</name>
+    <description lang="en">Personal Gentoo overlay providing additional applications, utilities, fonts, and desktop packages</description>
+    <homepage>https://github.com/jwihardi/huang</homepage>
+    <owner type="person">
+      <email>allarkvarkk@gmail.com</email>
+      <name>jwihardi</name>
+    </owner>
+    <source type="git">https://github.com/jwihardi/huang.git</source>
+    <feed>https://github.com/jwihardi/huang/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>hyproverlay</name>
@@ -2200,6 +2434,30 @@
     <feed>https://github.com/iritmaximus/overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>irregularthanis</name>
+    <description lang="en">Personal overlay: CachyOS's signed EAC kernel, signed systemd-boot and NVIDIA modules for Easy Anti-Cheat Linux v2, and a setup tool</description>
+    <homepage>https://github.com/irregularthanis/gentoo-overlay</homepage>
+    <owner type="person">
+      <email>evil.arthanis@gmail.com</email>
+      <name>irregularthanis</name>
+    </owner>
+    <source type="git">https://github.com/irregularthanis/gentoo-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/irregularthanis/gentoo-overlay.git</source>
+    <feed>https://github.com/irregularthanis/gentoo-overlay/commits/main.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>ISKOverlay</name>
+    <description lang="en">ISK Overlay</description>
+    <homepage>https://github.com/ShirayukiHimeji/ISKOverlay</homepage>
+    <owner type="person">
+      <email>iwan99263@gmail.com</email>
+      <name>ISK</name>
+    </owner>
+    <source type="git">https://github.com/ShirayukiHimeji/ISKOverlay.git</source>
+    <source type="git">git+ssh://git@github.com/ShirayukiHimeji/ISKOverlay.git</source>
+    <feed>https://github.com/ShirayukiHimeji/ISKOverlay/commits/main.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>jabuxas</name>
     <description lang="en">jabuxas personal overlay</description>
     <homepage>https://github.com/jabuxas/overlay</homepage>
@@ -2246,6 +2504,17 @@
     <source type="git">git+ssh://git@git.gentoo.org/proj/java.git</source>
     <feed>https://cgit.gentoo.org/proj/java.git/atom/</feed>
     <!-- <feed>https://cgit.gentoo.org/proj/java.git/rss/</feed> -->
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>jellyfin-desktop-overlay</name>
+    <description lang="en">Gentoo Overlay for Jellyfin Desktop app</description>
+    <homepage>https://github.com/Denellyne/jellyfin-desktop-overlay</homepage>
+    <owner type="person">
+      <email>gustavobarbosavs@gmail.com</email>
+      <name>Gustavo dos Santos</name>
+    </owner>
+    <source type="git">https://github.com/Denellyne/jellyfin-desktop-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/Denellyne/jellyfin-desktop-overlay.git</source>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>jjakob</name>
@@ -2380,6 +2649,21 @@
     <!-- <feed>https://cgit.gentoo.org/proj/kde.git/rss/</feed> -->
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>ket</name>
+    <description lang="en">Personal overlay with useful packages</description>
+    <homepage>https://www.ethgen.ch/cgi-bin/gitweb.cgi?p=gentoo/ket-overlay.git</homepage>
+    <owner type="person">
+      <email>Klaus+gentoo@Ethgen.de</email>
+      <name>Klaus Ethgen</name>
+    </owner>
+    <source type="git">git://www.ethgen.ch/gentoo/ket-overlay.git</source>
+    <source type="git">http://www.ethgen.ch/git/gentoo/ket-overlay.git</source>
+    <source type="git">https://www.ethgen.ch/git/gentoo/ket-overlay.git</source>
+    <feed>http://www.ethgen.ch/cgi-bin/gitweb.cgi?p=gentoo/ket-overlay.git;a=atom</feed>
+    <!-- <feed>https://www.ethgen.ch/cgi-bin/gitweb.cgi?p=gentoo/ket-overlay.git;a=atom</feed> -->
+    <!-- <feed>https://www.ethgen.ch/cgi-bin/gitweb.cgi?p=gentoo/ket-overlay.git;a=rss</feed> -->
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>khoverlay</name>
     <description>Khumba's overlay, with games, tools, themes, System76 drivers</description>
     <homepage>https://khumba.net/gentoo/</homepage>
@@ -2509,6 +2793,18 @@
     <feed>https://github.com/0xd34df00d/leechcraft-overlay/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>legoadk-overlay</name>
+    <description lang="en">legoadk's personal ebuild overlay.</description>
+    <homepage>https://github.com/legoadk/legoadk-overlay</homepage>
+    <owner type="person">
+      <email>legoguy@gmail.com</email>
+      <name>legoadk</name>
+    </owner>
+    <source type="git">https://github.com/legoadk/legoadk-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/legoadk/legoadk-overlay.git</source>
+    <feed>https://github.com/legoadk/legoadk-overlay/commits/master.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>lemon-lime</name>
     <description lang="en">Personal ebuild repository containing ebuilds that I could not find anywhere else.</description>
     <description lang="es">Repositorio personal con ebuilds que no logre encontrar en ningun otro lugar.</description>
@@ -2609,7 +2905,7 @@
   <repo quality="experimental" status="unofficial">
     <name>living180-overlay</name>
     <description lang="en">Personal overlay with various system and development tools</description>
-    <homepage>https://codeberg.org/living180/gentoo-overlay</homepage>
+    <homepage>https://codeberg.org/living180/living180-overlay</homepage>
     <owner type="person">
       <email>dharding@living180.net</email>
       <name>Daniel Harding</name>
@@ -2640,6 +2936,16 @@
     <source type="git">git+ssh://git@codeberg.org:lmkra/gentoo-overlay.git</source>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>local-ai</name>
+    <description lang="en">LocalAI server and inference backends built from source against system libraries</description>
+    <homepage>https://git.ipnmod.org/packages/local-ai-overlay</homepage>
+    <owner type="person">
+      <email>plamen@ipnmod.org</email>
+      <name>Plamen K. Kosseff</name>
+    </owner>
+    <source type="git">https://git.ipnmod.org/packages/local-ai-overlay.git</source>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>loongson</name>
     <description lang="en">
       Overlay for Loongson systems.
@@ -2654,6 +2960,18 @@
     <source type="git">https://github.com/xen0n/loongson-overlay.git</source>
     <source type="git">git+ssh://git@github.com/xen0n/loongson-overlay.git</source>
     <feed>https://github.com/xen0n/loongson-overlay/commits/master.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>lordbaraa-overlay</name>
+    <description lang="en">A collection of ebuilds by lordbaraa</description>
+    <homepage>https://codeberg.org/lordbaraa/gentoo-overlay</homepage>
+    <owner type="person">
+      <email>pub@lordbaraa.net</email>
+      <name>Lord Baraa</name>
+    </owner>
+    <source type="git">https://codeberg.org/lordbaraa/gentoo-overlay.git</source>
+    <source type="git">git+ssh://git@codeberg.org/lordbaraa/gentoo-overlay.git</source>
+    <feed>https://codeberg.org/lordbaraa/gentoo-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>luke-jr</name>
@@ -2723,18 +3041,6 @@
     </owner>
     <source type="git">https://github.com/immolo/mate-overlay.git</source>
     <source type="git">git+ssh://git@github.com/immolo/mate-overlay.git</source>
-  </repo>
-  <repo quality="experimental" status="unofficial">
-    <name>mbaraa-overlay</name>
-    <description lang="en">a collection of ebuilds by mbaraa</description>
-    <homepage>https://github.com/mbaraa/gentoo-overlay</homepage>
-    <owner type="person">
-      <email>pub@mbaraa.com</email>
-      <name>Baraa Al-Masri</name>
-    </owner>
-    <source type="git">https://github.com/mbaraa/gentoo-overlay.git</source>
-    <source type="git">git+ssh://git@github.com/mbaraa/gentoo-overlay.git</source>
-    <feed>https://github.com/mbaraa/gentoo-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>megacoffee</name>
@@ -2878,6 +3184,18 @@
     <source type="git">git+ssh://git@github.com/vincentdephily/moltonel-ebuilds.git</source>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>mrchicken</name>
+    <description lang="en">NexusSfan Personal Overlay</description>
+    <homepage>https://code.nolog.cz/NexusSfan/personaloverlay</homepage>
+    <owner type="person">
+      <email>nexussfan@duck.com</email>
+      <name>NexusSfan</name>
+    </owner>
+    <source type="git">https://code.nolog.cz/NexusSfan/personaloverlay.git</source>
+    <feed>https://code.nolog.cz/NexusSfan/personaloverlay.rss</feed>
+    <feed>https://code.nolog.cz/NexusSfan/personaloverlay.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>mrpenguin</name>
     <description lang="en">An igloo worth of (mostly) live 9999 ebuilds</description>
     <homepage>https://github.com/MrPenguin07/ebuilds</homepage>
@@ -2926,6 +3244,18 @@
     <source type="git">https://gitlab.com/mselimyavuz/mselimyavuz-overlay.git</source>
     <source type="git">git+ssh://git@gitlab.com:mselimyavuz/mselimyavuz-overlay.git</source>
     <feed>https://gitlab.com/mselimyavuz/mselimyavuz-overlay/-/commits/main?format=atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>mu-cow-overlay</name>
+    <description lang="en">Overlay hosting mu, a minimal privilege escalation runner</description>
+    <homepage>https://github.com/MulpinKR/mu-cow-overlay</homepage>
+    <owner type="person">
+      <email>derkaca751@gmail.com</email>
+      <name>MulpinKR</name>
+    </owner>
+    <source type="git">https://github.com/MulpinKR/mu-cow-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/MulpinKR/mu-cow-overlay.git</source>
+    <feed>https://github.com/MulpinKR/mu-cow-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>multilib-portage</name>
@@ -2990,6 +3320,20 @@
     <source type="git">git+ssh://git@git.gentoo.org/proj/mysql.git</source>
     <feed>https://cgit.gentoo.org/proj/mysql.git/atom/</feed>
     <!-- <feed>https://cgit.gentoo.org/proj/mysql.git/rss/</feed> -->
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>nadevko</name>
+    <description lang="en">Potentially (un)graceful ebuilds</description>
+    <description lang="by">Патэнцыйна (не)ладныя ебілды</description>
+    <homepage>https://codeberg.org/nadevko/ebuild-repo</homepage>
+    <owner type="person">
+      <email>me+oss@nadevko.cc</email>
+      <name>Nadeŭka</name>
+    </owner>
+    <source type="git">https://codeberg.org/nadevko/ebuild-repo.git</source>
+    <source type="git">ssh://git@codeberg.org/nadevko/ebuild-repo.git</source>
+    <feed>https://codeberg.org/nadevko/ebuild-repo.atom</feed>
+    <feed>https://codeberg.org/nadevko/ebuild-repo.rss</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>natinst</name>
@@ -3181,6 +3525,18 @@
     <feed>https://github.com/olifre/olifre-portage/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>omnidiff</name>
+    <description lang="en">OmniDiff, a content-aware diff tool for code, pictures, archives, fonts and more</description>
+    <homepage>https://github.com/ivankovic/gentoo-overlay</homepage>
+    <owner type="person">
+      <email>marko@ivankovic.me</email>
+      <name>Marko Ivankovic</name>
+    </owner>
+    <source type="git">https://github.com/ivankovic/gentoo-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/ivankovic/gentoo-overlay.git</source>
+    <feed>https://github.com/ivankovic/gentoo-overlay/commits/main.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>omrifiji</name>
     <description lang="en">My personal overlay.</description>
     <homepage>https://github.com/OMRIFIJI/omrifiji-overlay</homepage>
@@ -3217,6 +3573,18 @@
     <feed>https://github.com/Open-Transactions/gentoo-overlay/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>orbintsoft</name>
+    <description lang="en">Personal overlay by OrbintSoft: ebuilds for software not in the Gentoo tree, or variants of it.</description>
+    <homepage>https://github.com/OrbintSoft/orbintsoft-ebuild</homepage>
+    <owner type="person">
+      <email>stefano.balzarotti@orbintsoft.net</email>
+      <name>Stefano Balzarotti</name>
+    </owner>
+    <source type="git">https://github.com/OrbintSoft/orbintsoft-ebuild.git</source>
+    <source type="git">git+ssh://git@github.com/OrbintSoft/orbintsoft-ebuild.git</source>
+    <feed>https://github.com/OrbintSoft/orbintsoft-ebuild/commits/master.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>oubliette</name>
     <description lang="en">personal overlay of forgotten ebuilds</description>
     <homepage>https://github.com/nabbi/oubliette-overlay</homepage>
@@ -3241,13 +3609,13 @@
   <repo quality="experimental" status="unofficial">
     <name>overlay-of-FreshCrz</name>
     <description lang="en">Personal overlay</description>
-    <homepage>https://github.com/Papagemabodi/overlay-of-FreshCrz</homepage>
+    <homepage>https://gitlab.com/Papagemabodi/overlay-of-FreshCrz</homepage>
     <owner type="person">
       <email>yarikplaystryapishko@gmail.com</email>
       <name>Yaroslav Tryapishko</name>
     </owner>
-    <source type="git">https://github.com/Papagemabodi/overlay-of-FreshCrz.git</source>
-    <feed>https://github.com/Papagemabodi/overlay-of-FreshCrz/commits/master.atom</feed>
+    <source type="git">https://gitlab.com/Papagemabodi/overlay-of-FreshCrz.git</source>
+    <feed>https://gitlab.com/Papagemabodi/overlay-of-FreshCrz/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>overseerr-overlay</name>
@@ -3523,6 +3891,18 @@
     <feed>https://github.com/ppfeufer/gentoo-overlay/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>precizer</name>
+    <description lang="en">Gentoo overlay for Precizer, a lightweight file integrity verification and comparison tool</description>
+    <homepage>https://github.com/precizer/gentoo-overlay</homepage>
+    <owner type="person">
+      <email>jpy95dg6@anonaddy.com</email>
+      <name>Dennis Razumovsky</name>
+    </owner>
+    <source type="git">https://github.com/precizer/gentoo-overlay.git</source>
+    <source type="git">git+ssh://git@github.com/precizer/gentoo-overlay.git</source>
+    <feed>https://github.com/precizer/gentoo-overlay/commits/main.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>proaudio-gentoo</name>
     <description lang="en">New generation ProAudio overlay</description>
     <homepage>https://github.com/domichel/proaudio-gentoo</homepage>
@@ -3725,6 +4105,42 @@
     <source type="git">https://github.com/mahatma-kaganovich/raw.git</source>
     <source type="git">git+ssh://git@github.com/mahatma-kaganovich/raw.git</source>
     <feed>https://github.com/mahatma-kaganovich/raw/commits/master.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>redjard</name>
+    <description lang="en">redjard's personal repo, with various packages, profiles, surprises, ...</description>
+    <homepage>https://codeberg.org/redjard/repo</homepage>
+    <owner type="person">
+      <email>bugs.gentoo@redjard.org</email>
+      <name>redjard</name>
+    </owner>
+    <source type="git">https://codeberg.org/redjard/repo.git</source>
+    <source type="git">git+ssh://git@codeberg.org/redjard/repo.git</source>
+    <feed>https://codeberg.org/redjard/repo.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>rek2-overlay</name>
+    <description lang="en">ReK2's personal overlay for custom ebuilds</description>
+    <homepage>https://codeberg.org/rek2/rek2-overlay</homepage>
+    <owner type="person">
+      <email>rek2@hispagatos.org</email>
+      <name>ReK2</name>
+    </owner>
+    <source type="git">https://codeberg.org/rek2/rek2-overlay.git</source>
+    <source type="git">git+ssh://git@codeberg.org/rek2/rek2-overlay.git</source>
+    <feed>https://codeberg.org/rek2/rek2-overlay.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>remarkable</name>
+    <description lang="en">ebuilds related to reMarkable paper tablets</description>
+    <homepage>https://github.com/kobboi/remarkable</homepage>
+    <owner type="person">
+      <email>gentoo@lermytte.be</email>
+      <name>Christophe Lermytte</name>
+    </owner>
+    <source type="git">https://github.com/kobboi/remarkable.git</source>
+    <source type="git">git+ssh://git@github.com/kobboi/remarkable.git</source>
+    <feed>https://github.com/kobboi/remarkable/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="official">
     <name>rich0</name>
@@ -4140,6 +4556,17 @@
     <feed>https://github.com/ArsenShnurkov/shnurise/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>shortcircuit-overlay</name>
+    <description lang="en">S.Fynn's personal overlay</description>
+    <homepage>https://codeberg.org/synnfynn/shortcircuit-overlay</homepage>
+    <owner type="person">
+      <email>synnfynn@shortcircuit.bar</email>
+      <name>S.Fynn</name>
+    </owner>
+    <source type="git">https://codeberg.org/synnfynn/shortcircuit-overlay.git</source>
+    <feed>https://codeberg.org/synnfynn/shortcircuit-overlay.rss</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>sinustrom</name>
     <description lang="en">Sinustrom Gentoo Overlay</description>
     <homepage>https://codeberg.org/zpuskas/sinustrom-gentoo-overlay/</homepage>
@@ -4163,6 +4590,18 @@
     <source type="git">https://github.com/scriptkitties/overlay.git</source>
     <source type="git">git@github.com:scriptkitties/overlay.git</source>
     <feed>https://github.com/scriptkitties/overlay/commits/master.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>Slingshot</name>
+    <description lang="en">Slingshot's personal Gentoo overlay with packages for games, IM clients, and other misc software</description>
+    <homepage>https://gitea.com/slingshot/Slingshot</homepage>
+    <owner type="person">
+      <email>phighting@keemail.me</email>
+      <name>slingshot</name>
+    </owner>
+    <source type="git">https://gitea.com/slingshot/Slingshot.git</source>
+    <source type="git">git+ssh://git@gitea.com/slingshot/Slingshot.git</source>
+    <feed>https://gitea.com/slingshot/Slingshot.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>slonko</name>
@@ -4379,10 +4818,11 @@
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>stuff</name>
-    <description lang="en">Maintained by a small group of contributors,
-       covering a mix of niche needs: electron microscopy (HyperSpy /
-       4D-STEM), SANS/SAXS/XAFS scientific Python, micromagnetism, a
-       DeaDBeeF plugin ecosystem, and Python-2-pinned legacy packages.</description>
+    <description lang="en">Local AI on AMD Ryzen AI NPUs, ROCm and CUDA
+       (FastFlowLM, Lemonade, vLLM, llama.cpp, PyTorch, speech-to-text),
+       a Qt5 LTS mirror, scientific software (electron microscopy,
+       SANS/SAXS/XAFS, micromagnetism), DeaDBeeF plugins and
+       Python-2-pinned legacy packages.</description>
     <homepage>https://github.com/istitov/stuff</homepage>
     <owner type="person">
       <email>iohann.s.titov@gmail.com</email>
@@ -4623,7 +5063,7 @@
       <email>emneo@kreog.com</email>
       <name>Emily Flion</name>
     </owner>
-    <source type="git">git+https://git.sr.ht/~emneo/thuis</source>
+    <source type="git">https://git.sr.ht/~emneo/thuis</source>
     <feed>https://git.sr.ht/~emneo/thuis/log/rss.xml</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
@@ -4840,6 +5280,17 @@
     <feed>https://gitlab.com/plexvola/vaacus/commits/master.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
+    <name>val-vgms</name>
+    <description lang="en">Random package collection, mostly related to games and customization.</description>
+    <description lang="es">Colección aleatoria de paquetes, mayormente relacionados con juegos y personalización.</description>
+    <homepage>https://github.com/val-vgms/gentoo-overlay</homepage>
+    <owner type="person">
+      <email>valeriagracielamendezsanchez@gmail.com</email>
+      <name>Val</name>
+    </owner>
+    <source type="git">https://github.com/val-vgms/gentoo-overlay</source>
+  </repo>
+  <repo quality="experimental" status="unofficial">
     <name>vapoursynth</name>
     <description lang="en">Unofficial repository with all vapoursynth related ebuilds</description>
     <homepage>https://github.com/4re/vapoursynth-portage</homepage>
@@ -4908,6 +5359,18 @@
     <source type="git">https://github.com/MagelessMayhem/violet-funk.git</source>
     <source type="git">git+ssh://git@github.com/MagelessMayhem/violet-funk.git</source>
     <feed>https://github.com/MagelessMayhem/violet-funk/commits/master.atom</feed>
+  </repo>
+  <repo quality="experimental" status="unofficial">
+    <name>vitaly-zdanevich-overlay</name>
+    <description lang="en">Personal overlay with different packages</description>
+    <homepage>https://github.com/vitaly-zdanevich/gentoo-overlay</homepage>
+    <owner type="person">
+      <email>zdanevich.vitaly@ya.ru</email>
+      <name>Vitaly Zdanevich</name>
+    </owner>
+    <source type="git">https://github.com/vitaly-zdanevich/gentoo-overlay.git</source>
+    <source type="git">git@github.com:vitaly-zdanevich/gentoo-overlay.git</source>
+    <feed>https://github.com/vitaly-zdanevich/gentoo-overlay/commits/main.atom</feed>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>vklimovs</name>
@@ -5261,12 +5724,12 @@
   <repo quality="experimental" status="unofficial">
     <name>zerodaysfordays</name>
     <description>Jakob L. Kreuze's personal overlay.</description>
-    <homepage>https://git.sr.ht/~jakob/zerodaysfordays</homepage>
+    <homepage>https://git.jakob.space/zerodaysfordays.git/</homepage>
     <owner type="person">
       <email>zerodaysfordays@sdf.org</email>
       <name>Jakob L. Kreuze</name>
     </owner>
-    <source type="git">https://git.sr.ht/~jakob/zerodaysfordays</source>
+    <source type="git">https://git.jakob.space/zerodaysfordays.git/</source>
   </repo>
   <repo quality="experimental" status="unofficial">
     <name>zGentoo</name>
@@ -5297,7 +5760,7 @@
     <description>Zscheile Overlay</description>
     <homepage>https://codeberg.org/fogti/portage-zscheile</homepage>
     <owner type="person">
-      <email>fogti@ytrizja.de</email>
+      <email>fogti@posteo.net</email>
       <name>Ellen Emilia Anna Zscheile</name>
     </owner>
     <source type="git">https://codeberg.org/fogti/portage-zscheile.git</source>

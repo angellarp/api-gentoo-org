@@ -1,4 +1,4 @@
-# Copyright 2019-2025 Gentoo Authors
+# Copyright 2019-2026 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
 # This file provides a registry of active, requested and historical UID
@@ -34,6 +34,8 @@
 #
 # Please keep the list sorted by UID, GID, PROVIDER, NAME (in order),
 # and keep columns aligned (tab stops every 8 positions).
+#
+# Please DO NOT remove old entries, just change their PROVIDER to 'historical'.
 #
 # The wiki page at https://wiki.gentoo.org/wiki/UID_GID_Assignment_Table
 # should be kept in sync with this file.  The bin/update-wiki-table.py
@@ -251,7 +253,7 @@ qmails				206		-		acct		Removed from baselayout in [r1397](https://gitweb.gentoo
 realtime			-		206		acct
 postfix				207		207		acct		Removed from baselayout in [r1863](https://gitweb.gentoo.org/proj/baselayout.git/commit?id=7ae5ebbcb07f3a2190f17af7e7b09fe1caab35cc)
 postsrsd			208		-		acct		Used by mail-filter/postsrsd
-postdrop			-		208		acct		Removed from baselayout in [r1863](https://gitweb.gentoo.org/proj/baselayout.git/commit?id=7ae5ebbcb07f3a2190f17af7e7b09fe1caab35cc)
+# postdrop has gid 208. Entry moved to end of list when it acquired uid 564
 smmsp				209		209		acct		Removed from baselayout: user in [r2446](https://gitweb.gentoo.org/proj/baselayout.git/commit?id=a18589ef69d782aa5d88e5a6eac7f342aa2f6385), group in [r2445](https://gitweb.gentoo.org/proj/baselayout.git/commit?id=b0ce002d1a3d4e67d8c1f5ffe19970e2f943ec15)
 aerospike-amc			210		210		acct
 zookeeper			211		211		acct
@@ -318,7 +320,7 @@ tomcat				265		265		acct
 groonga				266		266		acct
 ceph				267		267		acct
 cvmfs				268		268		acct
-kibana				269		269		acct
+kibana				269		269		historical
 logstash			270		270		acct
 spire				271		271		acct
 plugdev				-		272		acct
@@ -613,7 +615,7 @@ sandmann			535		535		acct		Used by sys-power/sandmann-bin
 atuin				536		536		acct		Used by app-shells/atuin
 openhab				537		537		acct		Used by app-misc/openhab-bin
 redict				538		538		acct		Used by dev-db/redict
-microsoft-identity-broker	539		539		acct		Used by sys-auth/microsoft-identity-broker
+microsoft-identity-broker	539		539		historical
 uuidd				540		540		acct		Used by sys-apps/util-linux
 chrony_exporter			541		541		acct		Used by app-metrics/chrony_exporter
 owntone				542		-		acct
@@ -637,6 +639,11 @@ vinyl				558		558		acct		Used by www-servers/vinyl-cache
 valkey				559		559		acct		Used by dev-db/valkey
 powa				560		560		acct		Used by dev-db/powa-web
 systemd-imds			561		561		acct
+ollama				562		562		acct		Used by sci-ml/ollama
+unreal				563		563		acct		Used by games-fps/unreal, games-fps/unreal-tournament, games-fps/ut2004
+postdrop			564		208		acct		Used by mail-mta/postfix for postlift. Group removed from baselayout in [r1863](https://gitweb.gentoo.org/proj/baselayout.git/commit?id=7ae5ebbcb07f3a2190f17af7e7b09fe1caab35cc)
+mdatp				565		565		acct		Used by app-antivirus/mdatp
+pihole				566		566		acct		Used by net-dns/pihole{,-ftl}
 
 -				750..999	750..999	reserved	Dynamic allocation by user.eclass. Do not use!
 -				1000..60000	1000..60000	reserved	`UID_MIN`..`UID_MAX` / `GID_MIN`..`GID_MAX` in login.defs
